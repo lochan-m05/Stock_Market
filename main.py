@@ -62,5 +62,8 @@ def Stock(name):
     else:
         print("Invalid choice. Please run the program again and select 1, 2, or 3.")
 
+
+
+print("Wellcome to Stock Market!!")
 Stname=input("Enter the Stock Name :")
 Stock(Stname)
